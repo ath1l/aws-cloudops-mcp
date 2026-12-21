@@ -1,0 +1,11 @@
+@"
+.env
+*.pem
+*.csv
+.aws/
+__pycache__/
+.venv/
+venv/
+chroma_db/
+.DS_Store
+"@ | Set-Content .gitignore
